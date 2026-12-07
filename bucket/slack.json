@@ -1,5 +1,5 @@
 {
-    "version": "4.53.287",
+    "version": "4.53.304",
     "description": "Collaboration software",
     "homepage": "https://slack.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "arm64": {
-            "url": "https://downloads.slack-edge.com/desktop-releases/windows/arm64/4.53.287/Slack.msix",
-            "hash": "4c920a98f3dd18e6d06a8ea8a5c11904fa501de4001bf786e88f339a6a8dd779"
+            "url": "https://downloads.slack-edge.com/desktop-releases/windows/arm64/4.53.304/Slack.msix",
+            "hash": "b4227e62d3d2359e99268de3163b2387db2655f2c1144ace569f135560b9bf56"
         }
     },
     "pre_install": [
