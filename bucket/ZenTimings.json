@@ -1,10 +1,10 @@
 {
-    "version": "142.713",
-    "hash": "c49f5a4a66a2c438d8b2bddfde5338df67ad8bed835a5f2e3ad421b21c4d76a0",
+    "version": "143.789",
+    "hash": "d5f36364f51b6804443fec9cfb19485a1b81d17a59d164d1db74fa7b603020ae",
     "license": "GNU V3",
     "bin": "Zentimings.exe",
     "homepage": "https://github.com/irusanov/ZenTimings",
-    "url": "https://github.com/irusanov/ZenTimings/releases/download/v142.713/ZenTimings_v142.713.zip",
+    "url": "https://github.com/irusanov/ZenTimings/releases/download/v143.789/ZenTimings_v143.789.zip",
     "shortcuts": [
         [
             "ZenTimings.exe",
